@@ -1,0 +1,12 @@
+{
+  "name": "temperature-control-system",
+  "version": "1.0.0",
+  "description": "Industrial Temperature Control System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
